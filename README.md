@@ -42,6 +42,15 @@ Key Problems to Solve
 
 * Recurring Billing Burden: Even though maintenance contracts have fixed amounts, billing cycles, and clients, staff must manually check contracts and issue invoices one by one every month.
 
+How Common and Frequent It Is
+These challenges are not unique to SolBit; they are shared by most small and medium-sized IT and service companies with lean administrative teams. Organizing emails and to-dos happens daily, responding to customer inquiries occurs constantly, reconciling billing and collections takes place weekly, and issuing maintenance invoices alongside reviewing cash flow repeats monthly. High frequency and standardized formats make these tasks ideal candidates for automation.
+
+Personal Motivation
+As a business leader, I do not want the company's growth to be bottlenecked by administrative overhead that forces us to simply hire more staff. By cutting down the time spent on repetitive tasks, the same team can serve more customers faster, while members focus on work requiring human judgment and relationship-building.
+
+Why It Is Important and Compelling
+As Generative AI¹ and business system integration technologies (such as APIs² and MCP³) mature, SMEs⁴ can now adopt enterprise-grade workflow automation at a low cost. In particular, because cash flow and accounts receivable (AR)⁵ management are directly tied to an SME's survival, the impact of automation goes beyond cost reduction—it translates directly into operational stability.
+
 ## How is it used?
 
 Describe the process of using the solution. In what kind situations is the solution needed (environment, time, etc.)? Who are the users, what kinds of needs should be taken into account?

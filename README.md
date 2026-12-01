@@ -14,13 +14,19 @@ It is a company-wide workflow automation project designed to have AI agents hand
 
 ## Background
 
-Which problems does your idea solve? How common or frequent is this problem? What is your personal motivation? Why is this topic important or interesting?
+While a significant portion of Solbit’s administrative tasks repeat daily, weekly, and monthly in the same format, employees still handle them manually across multiple systems. The SS Project is an initiative designed to eliminate this "repetitive busywork," enabling key talent to dedicate more time to clients and core business growth.
 
-This is how you make a list, if you need one:
-* problem 1
-* problem 2
-* etc.
+Key Problems to Solve
 
+* Information Overload: Tasks are scattered across emails, messengers, CSR systems, and Excel spreadsheets, making it easy for critical requests or deadlines to get buried.
+
+* Delayed Customer Response: Initial responses to website and CSR inquiries are delayed outside business hours or when staff are unavailable, while agents repeatedly answer the same types of questions.
+
+* Missed Sales Opportunities: Leads and follow-up schedules rely on individual memory and personal notes, causing potential opportunities to slip through the cracks.
+
+* Manual Financial Operations: Monthly tasks—such as invoicing, payment verification, accounts receivable tracking, and cash flow statement updates—are cross-checked manually in Excel, creating risks of errors and omissions.
+
+* Recurring Billing Burden: Even though maintenance contracts have fixed amounts, billing cycles, and clients, staff must manually check contracts and issue invoices one by one every month.
 
 ## How is it used?
 

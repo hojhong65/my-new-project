@@ -1,191 +1,81 @@
 # my-new-project
 Building AI course project
-SS(Smart Solbit) Project 제안서
-2026년 12월 1일 · @Hojin Hong
-1. 아이디어 한 줄 요약 (Your idea in a nutshell)
-SS(Smart Solbit) Project는 솔비트의 반복적이고 정형화된 관리 업무를 AI 에이전트가 먼저 처리하고, 사람은 검토·승인·예외 처리에 집중하도록 만드는 전사 업무 자동화 프로젝트입니다.
-프로젝트는 하나의 공통 데이터·AI 플랫폼 위에 다섯 개의 모듈로 구성됩니다.
-1.  AI 개인비서: 메일 분류·요약, 할 일 추출과 리마인드, 답장·보고서 초안 작성
-2.  AI 고객응대: 홈페이지·CSR 시스템과 연계해 영업·서비스 문의에 1차 응대하고 담당자에게 배정
-3.  영업활동 지원: 리드 정리, 미팅 준비 자료, 제안서·견적서 초안, 후속 연락 알림
-4.  청구·수금·캐시플로우 관리: 미수금 현황 정리, 입금 매칭, 독촉 메일 초안, 현금흐름 예측
-5.  유지보수 계산서 자동발행: 계약 정보를 기준으로 정기 세금계산서를 생성하고 승인 후 발행
-핵심 원칙은 "AI가 초안을 만들고, 사람이 확정한다(Human-in-the-loop)"입니다.
-2. 배경 (Background)
-솔비트의 관리 업무 상당 부분은 매일·매주·매월 같은 형식으로 반복되지만, 여전히 사람이 여러 시스템을 오가며 수작업으로 처리하고 있습니다. SS Project는 이 "반복되는 손일"을 줄여 핵심 인력이 고객과 사업에 더 많은 시간을 쓰게 하려는 시도입니다.
-해결하려는 문제
-• 정보 과부하: 메일, 메신저, CSR 시스템, 엑셀에 업무가 흩어져 있어 중요한 요청이나 마감이 묻히기 쉽습니다.
-• 고객 응대 지연: 업무시간 외나 담당자 부재 시 홈페이지·CSR 문의에 대한 첫 응답이 늦어지고, 같은 유형의 질문에 반복해서 답하게 됩니다.
-• 영업 기회 누락: 리드와 후속 연락 일정이 개인 기억과 메모에 의존해 기회가 새어 나갑니다.
-• 재무 수작업: 청구서 발행, 입금 확인, 미수금 추적, 현금흐름표 갱신을 매달 엑셀로 대조하며 오류와 누락 위험이 있습니다.
-• 정기 계산서 발행 부담: 유지보수 계약은 금액·주기·고객이 정해져 있는데도, 매월 계약서를 확인해 하나씩 발행해야 합니다.
-얼마나 흔하고 자주 발생하는가
-이 문제들은 솔비트만의 문제가 아니라, 별도 관리 조직이 작은 중소 IT·서비스 기업 대부분이 겪는 일입니다. 메일·할 일 정리는 매일, 고객 문의 응대는 수시로, 청구·수금 대조는 매주, 유지보수 계산서 발행과 현금흐름 점검은 매월 반복됩니다. 발생 빈도가 높고 형식이 정해져 있다는 점이 자동화에 가장 적합한 조건입니다.
-개인적 동기
-경영자로서 회사의 성장이 "사람을 더 뽑아야 하는 관리 업무"에 묶이지 않기를 바랍니다. 반복 업무에 쓰이는 시간을 줄이면 같은 인원으로 더 많은 고객을 더 빠르게 응대할 수 있고, 구성원은 판단과 관계가 필요한 일에 집중할 수 있습니다.
-왜 중요하고 흥미로운가
-생성형 AI와 업무 시스템 연동(API, MCP 등) 기술이 성숙하면서, 대기업만 가능하던 수준의 업무 자동화를 중소기업도 낮은 비용으로 도입할 수 있게 되었습니다. 특히 캐시플로우와 미수금 관리는 중소기업의 생존과 직결되므로, 자동화의 효과가 비용 절감을 넘어 경영 안정성으로 이어집니다.
-3. 데이터와 AI 기법 (Data and AI techniques)
-SS Project는 새로운 데이터를 만들기보다 솔비트가 이미 가진 업무 데이터를 연결해 활용합니다. 따라서 성패는 AI 모델보다 데이터 연결과 품질(특히 계약·거래처 마스터 데이터의 정확성)에 달려 있습니다.
-데이터 소스
-데이터 소스
-주요 내용
-활용 모듈
-품질 점검 포인트
-메일·캘린더 (Microsoft 365 또는 Google Workspace)
-수신 메일, 일정, 첨부파일
-개인비서, 영업지원
-개인정보 접근 권한, 스팸·광고 메일 필터링
-홈페이지 문의폼·CSR 시스템
-문의 내역, 처리 이력, 고객·제품 정보
-고객응대
-과거 응대 이력의 일관성, 분류 코드 정비
-제품 매뉴얼·FAQ·사내 지식 문서
-제품 설명, 장애 대응 절차, 정책
-고객응대, 영업지원
-최신 버전 여부, 문서 간 내용 충돌
-고객·계약 마스터 (ERP 또는 엑셀)
-거래처, 계약 기간, 금액, 청구 주기
-계산서 발행, 수금
-중복 거래처, 만료 계약, 금액 변경 반영 여부
-회계·전자세금계산서 시스템
-발행 내역, 매출채권
-청구·수금
-계정과목 표준화
-은행 입출금 내역 (오픈뱅킹 API 또는 엑셀)
-입금자명, 금액, 일자
-수금 매칭, 캐시플로우
-입금자명과 거래처명 불일치
-영업 기록 (CRM 또는 영업일지)
-리드, 미팅 메모, 견적
-영업지원
-입력 누락, 단계 정의
-활용할 AI 기법
-AI 기법
-하는 일
-적용 예
-대규모 언어모델(LLM) 기반 생성
-문장 이해와 작성
-메일 요약, 답장·제안서·독촉 메일 초안
-텍스트 분류
-내용을 정해진 범주로 분류
-메일 우선순위, 문의 유형(영업/기술/청구) 분류와 담당자 배정
-정보 추출(Named Entity Recognition)
-문장에서 날짜·금액·회사명 등 추출
-메일에서 할 일과 마감일 추출, 발주서에서 품목·금액 추출
-검색 증강 생성(RAG)
-사내 문서를 검색해 근거로 답변
-매뉴얼·FAQ 기반 고객 문의 답변
-AI 에이전트·도구 호출(Tool use, MCP)
-여러 시스템을 조회·실행
-CSR 티켓 생성, 계산서 초안 생성, 일정 등록
-퍼지 매칭(Fuzzy matching)
-비슷한 문자열 연결
-은행 입금자명과 거래처·청구서 매칭
-시계열 예측
-과거 패턴으로 미래 값 추정
-월별 입금·지출 기반 현금흐름 예측
-규칙 기반 자동화(RPA·스케줄러)
-정해진 조건에 따라 실행
-매월 1일 유지보수 계산서 초안 일괄 생성
-정형 업무(계산서 발행, 입금 매칭)는 AI보다 규칙과 데이터 정합성이 핵심이고, 비정형 업무(메일, 문의 응대)는 LLM이 강점을 보입니다. 두 방식을 적재적소에 섞는 것이 이 프로젝트의 설계 원칙입니다.
-간단한 데모 구상: 유지보수 계산서 초안 + 입금 매칭
-가장 효과가 확실하고 위험이 낮은 유지보수 계산서 모듈을 첫 데모로 제안합니다. 아래는 계약 목록에서 이번 달 발행 대상을 골라 계산서 초안을 만들고, 입금자명을 퍼지 매칭으로 거래처에 연결하는 파이썬 예시입니다(데이터는 가상의 예시).
-import pandas as pd
-from datetime import date
-from rapidfuzz import process, fuzz
+<!-- This is the markdown template for the final project of the Building AI course, 
+created by Reaktor Innovations and University of Helsinki. 
+Copy the template, paste it to your GitHub README and edit! -->
 
-# 1) 유지보수 계약 마스터 (가상 데이터)
-contracts = pd.DataFrame({
-    "customer": ["(주)한빛테크", "대성정밀", "미래로지스"],
-    "monthly_fee": [1_100_000, 550_000, 2_200_000],
-    "cycle": ["monthly", "quarterly", "monthly"],
-    "start": ["2025-01-01", "2025-03-01", "2026-06-01"],
-    "end":   ["2027-12-31", "2026-12-31", "2027-05-31"],
-})
+# Project Title
 
-today = date(2026, 12, 1)
+Final project for the Building AI course
 
-def is_due(row):
-    start, end = pd.to_datetime(row.start).date(), pd.to_datetime(row.end).date()
-    if not (start <= today <= end):
-        return False
-    if row.cycle == "monthly":
-        return True
-    months = (today.year - start.year) * 12 + today.month - start.month
-    return months % 3 == 0  # quarterly
+## Summary
 
-due = contracts[contracts.apply(is_due, axis=1)].copy()
-due["supply"] = due.monthly_fee.where(due.cycle == "monthly", due.monthly_fee * 3)
-due["vat"] = (due.supply * 0.1).round()
-print("이번 달 계산서 초안 (승인 대기):")
-print(due[["customer", "supply", "vat"]])
+Describe briefly in 2-3 sentences what your project is about. About 250 characters is a nice length! 
 
-# 2) 은행 입금 내역과 거래처 퍼지 매칭
-deposits = ["한빛테크", "미래로지스틱스", "김대성"]
-for name in deposits:
-    match, score, _ = process.extractOne(name, contracts.customer, scorer=fuzz.WRatio)
-    status = "자동 매칭" if score >= 85 else "담당자 확인 필요"
-    print(f"{name} -> {match} ({score:.0f}점, {status})")
-데모의 핵심은 AI가 계산서를 직접 발행하지 않고 "승인 대기" 초안까지만 만든다는 점, 그리고 확신도가 낮은 매칭은 사람에게 넘긴다는 점입니다.
-4. 활용 방식 (How is it used)
-SS Project는 구성원이 이미 쓰는 도구(메일, 메신저, CSR 시스템, 회계 시스템) 안에서 동작하며, AI가 준비한 결과물을 사람이 확인·승인하는 방식으로 사용됩니다. 새 프로그램을 하나 더 배우게 하는 것이 아니라, 기존 업무 흐름 안에 "AI 동료"를 넣는 것이 목표입니다.
-누가, 어떤 상황에서 쓰는가
-사용자
-사용 상황
-AI가 하는 일
-사람이 하는 일
-대표·임원
-출근 직후, 이동 중
-메일·일정·미수금·현금 잔고를 담은 아침 브리핑
-우선순위 결정, 주요 메일 회신 승인
-영업 담당자
-미팅 전후, 견적 요청 시
-고객 이력 요약, 제안서·견적서 초안, 후속 연락 알림
-내용 보완, 고객과의 관계 형성
-기술지원·서비스 담당자
-CSR 문의 접수 시
-문의 분류, 유사 사례 검색, 답변 초안, 티켓 생성
-기술 판단, 최종 답변 확정
-재무·관리 담당자
-매주 수금 점검, 매월 계산서 발행
-계산서 초안, 입금 매칭, 미수금 리포트, 현금흐름 예측
-승인 후 발행, 예외 건 처리
-고객
-홈페이지·CSR 문의 시
-24시간 1차 응답, 접수 확인, 진행 상황 안내
-필요 시 담당자와 직접 소통 요청
-영향을 받는 사람들의 관점
-• 구성원: 반복 업무가 줄어드는 반면, "AI가 내 일을 대체하는 것 아닌가"라는 불안이 생길 수 있습니다. 자동화의 목적이 인력 감축이 아니라 업무 재배치와 역량 강화임을 처음부터 분명히 하고, 줄어든 시간을 어디에 쓸지 함께 정해야 합니다.
-• 고객: 빠른 응답을 반기지만, AI와 대화 중이라는 사실을 모르면 신뢰가 떨어질 수 있습니다. AI 응대임을 표시하고, 언제든 사람에게 연결되는 경로를 보장합니다.
-• 재무·관리 담당자: 계산서와 돈이 걸린 업무는 실수 한 번의 비용이 큽니다. AI는 초안과 근거를 제시하고, 발행·송금 같은 최종 실행은 반드시 사람의 승인을 거치게 합니다.
-• 협력사·거래처: 독촉 메일이나 안내가 기계적으로 느껴지면 관계가 상할 수 있으므로, 어조와 발송 시점은 담당자가 조정할 수 있어야 합니다.
-• 경영진: 실시간에 가까운 경영 지표를 얻는 대신, 데이터 보안과 AI 오류에 대한 책임 체계를 마련해야 합니다.
-5. 과제와 한계 (Challenges)
-SS Project는 반복적이고 규칙이 분명한 업무를 줄여 줄 뿐, 판단과 책임이 필요한 일을 대신하지는 못합니다. 다음은 이 프로젝트가 해결하지 못하거나 특별히 주의해야 할 부분입니다.
-• AI의 오류(환각): LLM은 그럴듯하지만 틀린 답을 만들 수 있습니다. 가격, 계약 조건, 기술 사양처럼 틀리면 안 되는 정보는 검증된 데이터에서만 가져오고, 고객에게 나가는 답변은 일정 기간 사람이 검수합니다.
-• 데이터 품질 의존: 계약 정보나 거래처 정보가 틀리면 자동화는 오류를 더 빨리, 더 많이 만듭니다. 자동화 이전에 마스터 데이터 정비가 선행되어야 합니다.
-• 비정형·예외 업무: 계약 변경 협상, 분쟁성 클레임, 감정적인 고객 응대, 신규 사업 판단 등은 자동화 대상이 아닙니다.
-• 법적 책임과 규정 준수: 세금계산서 발행, 개인정보 처리, 고객 데이터의 외부 AI 서비스 전송은 관련 법령(개인정보보호법, 부가가치세법 등)과 고객 계약 조건을 확인해야 합니다. 최종 법적 책임은 회사와 담당자에게 있습니다.
-• 보안: AI가 메일·회계·은행 데이터에 접근하는 만큼 권한 관리, 접근 로그, 데이터 보관 위치에 대한 정책이 필요합니다.
-• 시스템 연동의 제약: 기존 CSR·ERP·회계 시스템이 API를 제공하지 않으면 연동이 어렵거나 비용이 큽니다.
-• 조직 변화 관리: 도구가 좋아도 구성원이 쓰지 않으면 효과가 없습니다. 업무 방식의 변화와 교육이 기술보다 어려울 수 있습니다.
-• 비용과 유지보수: AI 서비스 사용료, 연동 개발비, 지속적인 프롬프트·규칙 관리 비용이 발생하므로 모듈별 효과를 측정해 투자 우선순위를 정해야 합니다.
-• 현금흐름 예측의 한계: 예측은 과거 패턴에 기반하므로 대형 수주, 고객 부도, 경기 변화 같은 예외적 사건은 반영하지 못합니다.
-6. 향후 계획 (What next)
-SS Project는 위험이 낮고 효과가 확실한 업무에서 시작해, 각 단계의 성과가 검증될 때마다 다음 영역으로 넓혀 갑니다. 각 관문을 통과하지 못하면 다음 단계로 넘어가지 않습니다.
-유지보수 계산서는 규칙이 명확해 오류를 쉽게 검증할 수 있으므로, 1단계의 강조된 영역이 첫 성과를 보여줄 최적의 출발점입니다.
-3단계 이후에는 다음과 같이 성장할 수 있습니다.
-• 에이전트 간 협업: 영업 에이전트가 수주를 확정하면 계약 등록, 계산서 일정 생성, 현금흐름 예측 갱신이 자동으로 이어지는 전사 업무 흐름으로 연결합니다.
-• 예측형 업무 지원: 고객 문의 패턴과 장애 이력을 분석해 유지보수 갱신 시점, 추가 영업 기회, 이탈 위험 고객을 미리 알려 줍니다.
-• 음성·모바일 비서: 이동 중에도 음성으로 브리핑을 듣고 승인할 수 있게 합니다.
-• 성과 측정 체계: 절감 시간, 응답 시간, 미수금 회수 기간(DSO), 계산서 오류율을 지표로 관리해 투자 효과를 수치로 확인합니다.
-• 솔루션화: 솔비트에서 검증된 모델을 비슷한 규모의 중소 IT·서비스 기업에 제공하는 신규 사업으로 발전시킬 수 있습니다.
-7. 감사의 말 (Acknowledgments)
-• Building AI 과정 (University of Helsinki · MinnaLearn): 이 제안서의 구성과 문제 정의 방식에 영감을 주었습니다. buildingai.elementsofai.com
-• pandas (BSD 3-Clause License): 데모의 계약·청구 데이터 처리. pandas.pydata.org
-• RapidFuzz (MIT License): 데모의 입금자명–거래처 퍼지 매칭. github.com/rapidfuzz/RapidFuzz
-• Model Context Protocol(MCP) (Anthropic 공개 표준): AI와 메일·CSR·회계 시스템을 연결하는 방식의 참고. modelcontextprotocol.io
-• 대규모 언어모델 서비스: 메일 요약, 문의 응대, 문서 초안 작성의 기반 기술.
-• 솔비트 구성원: 현장에서 반복 업무의 불편함을 공유해 준 동료들이 이 프로젝트의 출발점입니다.
-데모 코드의 데이터는 모두 가상의 예시이며, 실제 고객 정보는 포함하지 않았습니다.
+
+## Background
+
+Which problems does your idea solve? How common or frequent is this problem? What is your personal motivation? Why is this topic important or interesting?
+
+This is how you make a list, if you need one:
+* problem 1
+* problem 2
+* etc.
+
+
+## How is it used?
+
+Describe the process of using the solution. In what kind situations is the solution needed (environment, time, etc.)? Who are the users, what kinds of needs should be taken into account?
+
+Images will make your README look nice!
+Once you upload an image to your repository, you can link link to it like this (replace the URL with file path, if you've uploaded an image to Github.)
+![Cat](https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg)
+
+If you need to resize images, you have to use an HTML tag, like this:
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg" width="300">
+
+This is how you create code examples:
+```
+def main():
+   countries = ['Denmark', 'Finland', 'Iceland', 'Norway', 'Sweden']
+   pop = [5615000, 5439000, 324000, 5080000, 9609000]   # not actually needed in this exercise...
+   fishers = [1891, 2652, 3800, 11611, 1757]
+
+   totPop = sum(pop)
+   totFish = sum(fishers)
+
+   # write your solution here
+
+   for i in range(len(countries)):
+      print("%s %.2f%%" % (countries[i], 100.0))    # current just prints 100%
+
+main()
+```
+
+
+## Data sources and AI methods
+Where does your data come from? Do you collect it yourself or do you use data collected by someone else?
+If you need to use links, here's an example:
+[Twitter API](https://developer.twitter.com/en/docs)
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
+
+## Challenges
+
+What does your project _not_ solve? Which limitations and ethical considerations should be taken into account when deploying a solution like this?
+
+## What next?
+
+How could your project grow and become something even more? What kind of skills, what kind of assistance would you  need to move on? 
+
+
+## Acknowledgments
+
+* list here the sources of inspiration 
+* do not use code, images, data etc. from others without permission
+* when you have permission to use other people's materials, always mention the original creator and the open source / Creative Commons licence they've used
+  <br>For example: [Sleeping Cat on Her Back by Umberto Salvagnin](https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg#filelinks) / [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+* etc

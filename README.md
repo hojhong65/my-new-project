@@ -12,6 +12,20 @@ Final project for the Building AI course
 
 It is a company-wide workflow automation project designed to have AI agents handle Solbit's repetitive, standardized administrative tasks first, allowing employees to focus on review, approval, and exception handling. "Building AI course project"
 
+The project consists of five modules built on a single, unified data and AI platform:
+
+1. AI Personal Assistant: Classifies and summarizes emails, extracts to-dos with reminders, and drafts replies and reports.
+
+2. AI Customer Service: Integrates with the website and CSR¹ system to handle initial sales and service inquiries and route them to the appropriate representatives.
+
+3. Sales Activity Support: Organizes leads, prepares meeting materials, drafts proposals and quotes, and sends follow-up reminders.
+
+4. Billing, Collection & Cash Flow Management: Tracks accounts receivable (AR)², matches incoming payments, drafts payment reminder emails, and forecasts cash flow.
+
+5. Automated Maintenance Invoicing: Generates recurring tax invoices based on contract terms and issues them upon approval.
+
+The core principle is "AI drafts, humans confirm" (Human-in-the-loop)³.
+
 ## Background
 
 While a significant portion of Solbit’s administrative tasks repeat daily, weekly, and monthly in the same format, employees still handle them manually across multiple systems. The SS Project is an initiative designed to eliminate this "repetitive busywork," enabling key talent to dedicate more time to clients and core business growth.

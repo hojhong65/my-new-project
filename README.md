@@ -111,9 +111,10 @@ for name in deposits:
 Rather than generating new data, the SS Project connects and utilizes SolBit's existing operational data. Consequently, its success depends more on data connectivity and quality—particularly the accuracy of contract and client master data—than on the AI model itself.
 
 Data Sources
-<img src="https://github.com/hojhong65/my-new-project/blob/main/SS%20Project%20image.png">
+<img src="[https://github.com/hojhong65/my-new-project/blob/main/Data%20Source.png]">
 
-
+AI Techniques to Leverage
+<img src="[https://github.com/hojhong65/my-new-project/blob/main/Data%20Source.png]">
 
 If you need to use links, here's an example:
 [Twitter API](https://developer.twitter.com/en/docs)

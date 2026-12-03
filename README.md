@@ -55,10 +55,7 @@ As Generative AI¹ and business system integration technologies (such as APIs² 
 
 The SS Project operates directly within the tools your team already uses—such as email, messenger, CSR (Customer Service Request) systems, and accounting software—following a human-in-the-loop workflow where employees review and approve AI-generated outputs. Rather than forcing your team to learn yet another new program, the goal is to seamlessly embed an "AI coworker" into your existing workflows.
 
-Who Uses It and WhenUserUse CaseWhat AI DoesWhat Humans DoCEOs & ExecutivesRight after arriving at work, while on the moveMorning briefings covering emails, schedules, accounts receivable (AR), and cash balancesSet priorities, approve replies to key emailsSales RepresentativesBefore/after meetings, upon quote requestsSummarize customer history, draft proposals/quotes, send follow-up remindersRefine content, build customer relationshipsTech Support & Service StaffUpon receiving a CSR inquiryCategorize inquiries, search similar cases, draft responses, create ticketsMake technical judgments, finalize responsesFinance & Admin StaffWeekly collection checks, monthly invoicingDraft invoices, match payments, generate AR reports, forecast cash flowApprove and issue invoices, handle exceptionsCustomersWhen submitting website or CSR inquiriesProvide 24/7 initial responses, confirm receipt, share progress updatesRequest direct communication with a representative when needed
-
-
-
+Who Uses It and When
 Images will make your README look nice!
 Once you upload an image to your repository, you can link link to it like this (replace the URL with file path, if you've uploaded an image to Github.)
 ![Cat](https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg)

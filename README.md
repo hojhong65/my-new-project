@@ -58,27 +58,63 @@ The SS Project operates directly within the tools your team already uses—such 
 Who Uses It and When
 <img src="https://github.com/hojhong65/my-new-project/blob/main/SS%20Project%20image.png">
 
+Perspectives of Impacted Stakeholders
+* Employees: While repetitive tasks decrease, anxiety over whether "AI will replace my job" may arise. You must clarify from the outset that the goal of automation is not workforce reduction, but task reallocation and upskilling, and jointly decide how to utilize the saved time.
+* Customers: They welcome fast responses, but trust can erode if they do not realize they are interacting with an AI. Clearly disclose that the response is AI-generated and guarantee an option to connect with a human representative at any time.
+* Finance & Admin Staff: In tasks involving invoices and money, the cost of a single mistake is high. AI should only provide drafts and supporting data, while final execution—such as issuing invoices or transferring funds—must always require human approval.
+* Partners & Vendors: Automated dunning emails or notices can damage relationships if they feel robotic, so the person in charge must be able to adjust the tone and sending schedule.
+* Executives: In exchange for near-real-time business metrics, leadership must establish a governance framework for data security and accountability regarding AI errors.
+* Dunning Emails: Formal reminders or notices sent to customers or clients to collect overdue payments.
+* Governance Framework: A structured system of rules, policies, and accountability used to manage risks, security, and decision-making within an organization.
+
 This is how you create code examples:
 ```
-def main():
-   countries = ['Denmark', 'Finland', 'Iceland', 'Norway', 'Sweden']
-   pop = [5615000, 5439000, 324000, 5080000, 9609000]   # not actually needed in this exercise...
-   fishers = [1891, 2652, 3800, 11611, 1757]
+import pandas as pd
+from datetime import date
+from rapidfuzz import process, fuzz
 
-   totPop = sum(pop)
-   totFish = sum(fishers)
+# 1) 유지보수 계약 마스터 (가상 데이터)
+contracts = pd.DataFrame({
+    "customer": ["(주)한빛테크", "대성정밀", "미래로지스"],
+    "monthly_fee": [1_100_000, 550_000, 2_200_000],
+    "cycle": ["monthly", "quarterly", "monthly"],
+    "start": ["2025-01-01", "2025-03-01", "2026-06-01"],
+    "end":   ["2027-12-31", "2026-12-31", "2027-05-31"],
+})
 
-   # write your solution here
+today = date(2026, 12, 1)
 
-   for i in range(len(countries)):
-      print("%s %.2f%%" % (countries[i], 100.0))    # current just prints 100%
+def is_due(row):
+    start, end = pd.to_datetime(row.start).date(), pd.to_datetime(row.end).date()
+    if not (start <= today <= end):
+        return False
+    if row.cycle == "monthly":
+        return True
+    months = (today.year - start.year) * 12 + today.month - start.month
+    return months % 3 == 0  # quarterly
 
-main()
+due = contracts[contracts.apply(is_due, axis=1)].copy()
+due["supply"] = due.monthly_fee.where(due.cycle == "monthly", due.monthly_fee * 3)
+due["vat"] = (due.supply * 0.1).round()
+print("이번 달 계산서 초안 (승인 대기):")
+print(due[["customer", "supply", "vat"]])
+
+# 2) 은행 입금 내역과 거래처 퍼지 매칭
+deposits = ["한빛테크", "미래로지스틱스", "김대성"]
+for name in deposits:
+    match, score, _ = process.extractOne(name, contracts.customer, scorer=fuzz.WRatio)
+    status = "자동 매칭" if score >= 85 else "담당자 확인 필요"
+    print(f"{name} -> {match} ({score:.0f}점, {status})")
 ```
 
-
 ## Data sources and AI methods
-Where does your data come from? Do you collect it yourself or do you use data collected by someone else?
+Rather than generating new data, the SS Project connects and utilizes SolBit's existing operational data. Consequently, its success depends more on data connectivity and quality—particularly the accuracy of contract and client master data—than on the AI model itself.
+
+Data Sources
+<img src="https://github.com/hojhong65/my-new-project/blob/main/SS%20Project%20image.png">
+
+
+
 If you need to use links, here's an example:
 [Twitter API](https://developer.twitter.com/en/docs)
 

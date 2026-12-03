@@ -114,24 +114,28 @@ Data Sources
 <img src="[https://github.com/hojhong65/my-new-project/blob/main/Data%20Source.png]">
 
 AI Techniques to Leverage
-<img src="[https://github.com/hojhong65/my-new-project/blob/main/Data%20Source.png]">
+<img src="[https://github.com/hojhong65/my-new-project/blob/main/AI%20Technique.png]">
 
-If you need to use links, here's an example:
-[Twitter API](https://developer.twitter.com/en/docs)
-
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+For structured tasks (such as invoice issuance and payment matching), rules and data integrity matter more than AI, whereas LLMs (Large Language Models) excel at unstructured tasks (such as email and inquiry responses). Blending both approaches in the right places is the core design principle of this project.
 
 ## Challenges
 
-What does your project _not_ solve? Which limitations and ethical considerations should be taken into account when deploying a solution like this?
+The SS Project only reduces repetitive tasks with clear rules; it cannot replace work that requires judgment and accountability. Below are areas the project cannot solve or that require special attention.
+
+* AI Errors (Hallucinations): LLMs (Large Language Models) can generate plausible-sounding but incorrect answers. Pull critical information—such as pricing, contract terms, and technical specifications—only from verified data, and have humans review outbound customer responses for an initial period.
+* Dependence on Data Quality: If contract or client data is wrong, automation generates errors faster and at greater scale. Clean up master data before automating.
+* Unstructured & Exception Tasks: Contract renegotiations, disputed claims, emotionally charged customer responses, and new-business decisions are out of scope for automation.
+* Legal Liability & Regulatory Compliance: Tax invoice issuance, personal data handling, and sending customer data to external AI services must align with applicable laws—such as the Personal Information Protection Act and Value-Added Tax Act—and customer contract terms. Final legal liability rests with the company and the person in charge.
+* Security: Because AI accesses email, accounting, and banking data, establish policies for access permissions, access logs, and data storage locations.
+* System Integration Constraints: If legacy CSR, ERP (Enterprise Resource Planning), or accounting systems lack APIs (Application Programming Interfaces), integration becomes difficult or costly.
+*Organizational Change Management: Even strong tools fail if staff do not adopt them. Shifting workflows and training people can prove harder than the technology itself.
+*Costs & Maintenance: AI service fees, integration development costs, and ongoing prompt and rule maintenance apply, so measure impact by module to set investment priorities.
+* Limits of Cash Flow Forecasting: Forecasts rely on past patterns and cannot capture exceptional events such as large wins, customer insolvencies, or macroeconomic shifts.
 
 ## What next?
 
-How could your project grow and become something even more? What kind of skills, what kind of assistance would you  need to move on? 
-
+The SS Project starts with low-risk, high-impact tasks and expands into subsequent areas only as the results of each phase are verified. If a phase fails to pass its stage gate, the project does not advance to the next step.
+<img src="[https://github.com/hojhong65/my-new-project/blob/main/AI%20Technique.png]">
 
 ## Acknowledgments
 

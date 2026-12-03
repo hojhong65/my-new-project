@@ -56,8 +56,7 @@ As Generative AI¹ and business system integration technologies (such as APIs² 
 The SS Project operates directly within the tools your team already uses—such as email, messenger, CSR (Customer Service Request) systems, and accounting software—following a human-in-the-loop workflow where employees review and approve AI-generated outputs. Rather than forcing your team to learn yet another new program, the goal is to seamlessly embed an "AI coworker" into your existing workflows.
 
 Who Uses It and When
-Images will make your README look nice!
-Once you upload an image to your repository, you can link link to it like this (replace the URL with file path, if you've uploaded an image to Github.)
+https://github.com/hojhong65/my-new-project/blob/main/SS%20Project%20image.png
 ![Cat](https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg)
 
 If you need to resize images, you have to use an HTML tag, like this:

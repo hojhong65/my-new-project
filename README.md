@@ -111,10 +111,10 @@ for name in deposits:
 Rather than generating new data, the SS Project connects and utilizes SolBit's existing operational data. Consequently, its success depends more on data connectivity and quality—particularly the accuracy of contract and client master data—than on the AI model itself.
 
 Data Sources
-<img src="[https://github.com/hojhong65/my-new-project/blob/main/Data%20Source.png]">
+<img src="https://github.com/hojhong65/my-new-project/blob/main/Data%20Source.png">
 
 AI Techniques to Leverage
-<img src="[https://github.com/hojhong65/my-new-project/blob/main/AI%20Technique.png]">
+<img src="https://github.com/hojhong65/my-new-project/blob/main/AI%20Technique.png">
 
 For structured tasks (such as invoice issuance and payment matching), rules and data integrity matter more than AI, whereas LLMs (Large Language Models) excel at unstructured tasks (such as email and inquiry responses). Blending both approaches in the right places is the core design principle of this project.
 
@@ -135,7 +135,7 @@ The SS Project only reduces repetitive tasks with clear rules; it cannot replace
 ## What next?
 
 The SS Project starts with low-risk, high-impact tasks and expands into subsequent areas only as the results of each phase are verified. If a phase fails to pass its stage gate, the project does not advance to the next step.
-<img src="[https://github.com/hojhong65/my-new-project/blob/main/What%20Next.png]">
+<img src="https://github.com/hojhong65/my-new-project/blob/main/What%20Next.png">
 
 ## Acknowledgments
 

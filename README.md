@@ -135,12 +135,15 @@ The SS Project only reduces repetitive tasks with clear rules; it cannot replace
 ## What next?
 
 The SS Project starts with low-risk, high-impact tasks and expands into subsequent areas only as the results of each phase are verified. If a phase fails to pass its stage gate, the project does not advance to the next step.
-<img src="[https://github.com/hojhong65/my-new-project/blob/main/AI%20Technique.png]">
+<img src="[https://github.com/hojhong65/my-new-project/blob/main/What%20Next.png]">
 
 ## Acknowledgments
 
-* list here the sources of inspiration 
-* do not use code, images, data etc. from others without permission
-* when you have permission to use other people's materials, always mention the original creator and the open source / Creative Commons licence they've used
-  <br>For example: [Sleeping Cat on Her Back by Umberto Salvagnin](https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg#filelinks) / [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-* etc
+* "Building AI" Course (University of Helsinki & MinnaLearn): Inspired the structure and problem-definition approach of this proposal. Available at buildingai.elementsofai.com.
+* pandas (BSD 3-Clause License): Used for processing contract and billing data in the demo. Information at pandas.pydata.org.
+* RapidFuzz (MIT License): Used for fuzzy matching of depositor names to client accounts in the demo. Repository at github.com/rapidfuzz/RapidFuzz.
+* Model Context Protocol (MCP) (Anthropic Open Standard): Referenced for the method of connecting AI to email, CSR, and accounting systems. Details at modelcontextprotocol.io.
+* Large Language Model (LLM) Services: The foundational technology enabling email summarization, inquiry responses, and document drafting.
+* SolBit Team Members: Our colleagues whose insights into on-site operational inefficiencies formed the starting point for this project.
+
+All data used in the demo code is entirely fictional and does not contain actual customer information.

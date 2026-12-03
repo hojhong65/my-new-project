@@ -57,10 +57,6 @@ The SS Project operates directly within the tools your team already uses—such 
 
 Who Uses It and When
 <img src="https://github.com/hojhong65/my-new-project/blob/main/SS%20Project%20image.png">
-![Cat](https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg)
-
-If you need to resize images, you have to use an HTML tag, like this:
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg" width="300">
 
 This is how you create code examples:
 ```

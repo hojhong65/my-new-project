@@ -55,7 +55,7 @@ As Generative AI¹ and business system integration technologies (such as APIs² 
 
 The SS Project operates directly within the tools your team already uses—such as email, messenger, CSR (Customer Service Request) systems, and accounting software—following a human-in-the-loop workflow where employees review and approve AI-generated outputs. Rather than forcing your team to learn yet another new program, the goal is to seamlessly embed an "AI coworker" into your existing workflows.
 
-# Who Uses It and When
+### Who Uses It and When
 <img src="https://github.com/hojhong65/my-new-project/blob/main/SS%20Project%20image.png">
 
 Perspectives of Impacted Stakeholders
@@ -110,10 +110,10 @@ for name in deposits:
 ## Data sources and AI methods
 Rather than generating new data, the SS Project connects and utilizes SolBit's existing operational data. Consequently, its success depends more on data connectivity and quality—particularly the accuracy of contract and client master data—than on the AI model itself.
 
-# Data Sources
+### Data Sources
 <img src="https://github.com/hojhong65/my-new-project/blob/main/Data%20Source.png">
 
-# AI Techniques to Leverage
+### AI Techniques to Leverage
 <img src="https://github.com/hojhong65/my-new-project/blob/main/AI%20Technique.png">
 
 For structured tasks (such as invoice issuance and payment matching), rules and data integrity matter more than AI, whereas LLMs (Large Language Models) excel at unstructured tasks (such as email and inquiry responses). Blending both approaches in the right places is the core design principle of this project.

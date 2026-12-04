@@ -4,6 +4,7 @@ Final project for the Building AI course
 
 ## Summary
 
+As the head of a small enterprise overseeing multiple operations, effective task management is vital. Therefore, I need an operational support system capable of serving as a personal assistant.
 It is a company-wide workflow automation project designed to have AI agents handle Solbit's repetitive, standardized administrative tasks first, allowing employees to focus on review, approval, and exception handling. "Building AI course project"
 
 The project consists of five modules built on a single, unified data and AI platform:

@@ -16,15 +16,17 @@ The project consists of five modules built on a single, unified data and AI plat
 
 1. AI Personal Assistant: Classifies and summarizes emails, extracts to-dos with reminders, and drafts replies and reports.
 
-2. AI Customer Service: Integrates with the website and CSR¹ system to handle initial sales and service inquiries and route them to the appropriate representatives.
+2. AI Customer Service: Integrates with the website and CSR system to handle initial sales and service inquiries and route them to the appropriate representatives.
 
 3. Sales Activity Support: Organizes leads, prepares meeting materials, drafts proposals and quotes, and sends follow-up reminders.
 
-4. Billing, Collection & Cash Flow Management: Tracks accounts receivable (AR)², matches incoming payments, drafts payment reminder emails, and forecasts cash flow.
+4. Billing, Collection & Cash Flow Management: Tracks accounts receivable (AR), matches incoming payments, drafts payment reminder emails, and forecasts cash flow.
 
 5. Automated Maintenance Invoicing: Generates recurring tax invoices based on contract terms and issues them upon approval.
 
-The core principle is "AI drafts, humans confirm" (Human-in-the-loop)³.
+The core principle is "AI drafts, humans confirm" (Human-in-the-loop).
+
+<img src="https://github.com/hojhong65/my-new-project/blob/main/MainDashboard.png">
 
 ## Background
 
@@ -49,7 +51,7 @@ Personal Motivation
 As a business leader, I do not want the company's growth to be bottlenecked by administrative overhead that forces us to simply hire more staff. By cutting down the time spent on repetitive tasks, the same team can serve more customers faster, while members focus on work requiring human judgment and relationship-building.
 
 Why It Is Important and Compelling
-As Generative AI¹ and business system integration technologies (such as APIs² and MCP³) mature, SMEs⁴ can now adopt enterprise-grade workflow automation at a low cost. In particular, because cash flow and accounts receivable (AR)⁵ management are directly tied to an SME's survival, the impact of automation goes beyond cost reduction—it translates directly into operational stability.
+As Generative AI and business system integration technologies (such as APIs and MCP) mature, SMEs can now adopt enterprise-grade workflow automation at a low cost. In particular, because cash flow and accounts receivable (AR) management are directly tied to an SME's survival, the impact of automation goes beyond cost reduction—it translates directly into operational stability.
 
 ## How is it used?
 
@@ -128,8 +130,8 @@ The SS Project only reduces repetitive tasks with clear rules; it cannot replace
 * Legal Liability & Regulatory Compliance: Tax invoice issuance, personal data handling, and sending customer data to external AI services must align with applicable laws—such as the Personal Information Protection Act and Value-Added Tax Act—and customer contract terms. Final legal liability rests with the company and the person in charge.
 * Security: Because AI accesses email, accounting, and banking data, establish policies for access permissions, access logs, and data storage locations.
 * System Integration Constraints: If legacy CSR, ERP (Enterprise Resource Planning), or accounting systems lack APIs (Application Programming Interfaces), integration becomes difficult or costly.
-*Organizational Change Management: Even strong tools fail if staff do not adopt them. Shifting workflows and training people can prove harder than the technology itself.
-*Costs & Maintenance: AI service fees, integration development costs, and ongoing prompt and rule maintenance apply, so measure impact by module to set investment priorities.
+* Organizational Change Management: Even strong tools fail if staff do not adopt them. Shifting workflows and training people can prove harder than the technology itself.
+* Costs & Maintenance: AI service fees, integration development costs, and ongoing prompt and rule maintenance apply, so measure impact by module to set investment priorities.
 * Limits of Cash Flow Forecasting: Forecasts rely on past patterns and cannot capture exceptional events such as large wins, customer insolvencies, or macroeconomic shifts.
 
 ## What next?

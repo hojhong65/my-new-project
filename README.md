@@ -20,7 +20,7 @@ The project consists of five modules built on a single, unified data and AI plat
 
 The core principle is "AI drafts, humans confirm" (Human-in-the-loop).
 
-<img src="https://github.com/hojhong65/my-new-project/blob/main/MainDashboard.png">
+<img src="https://github.com/hojhong65/my-new-project/blob/main/MainDashboard_Eng.png">
 
 ## Background
 
